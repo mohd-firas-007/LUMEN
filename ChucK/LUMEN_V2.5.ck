@@ -65,9 +65,7 @@ while (true) {
 
     // Process only complete six-sensor lines
     if (count == 6) {
-
         for (0 => int i; i < 6; i++) {
-
             Math.max(0, Math.min(1023, values[i]))
                 => values[i];
 
@@ -119,7 +117,7 @@ while (true) {
             }
         }
 
-        // Display live readings
+        // Displays live readings
         <<< "LDR:", values[0], values[1], values[2],
             values[3], values[4], values[5] >>>;
     }
